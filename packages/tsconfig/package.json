@@ -1,0 +1,11 @@
+{
+  "name": "@su9-ui/tsconfig",
+  "version": "1.0.0",
+  "description": "Shared TypeScript configurations",
+  "private": false,
+  "files": [
+    "base.json",
+    "react.json",
+    "vue.json"
+  ]
+}
