@@ -87,6 +87,7 @@ const props = withDefaults(
   <button
     :disabled="disabled"
     :type="type"
+    class="su9-btn"
   >
     <slot />
   </button>
@@ -114,4 +115,11 @@ withDefaults(
 );
 </script>
 
-<style scoped></style>
+<style scoped>
+.su9-btn {
+  display: block;
+  width: 100px;
+  height: 100px;
+  background-color: red;
+}
+</style>

@@ -6,3 +6,6 @@ dist
 
 # Ignore logs
 .turbo
+
+# Ignore Vitepress build cache
+**/.vitepress/cache
